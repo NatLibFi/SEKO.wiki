@@ -549,7 +549,7 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+67
    Sovittiin, että Jaakko Tuohiniemi muotoilee täsmällisen ehdotuksen Luumu-ryhmän seuraajaryhmän käsiteltäväksi.
 
 
-#Musiikin metatiedon asiantuntijaryhmä
+# Musiikin metatiedon asiantuntijaryhmä
 
 ### Kokous 1 (8.2.2018)
 https://www.kiwi.fi/pages/viewpage.action?pageId=91751316
