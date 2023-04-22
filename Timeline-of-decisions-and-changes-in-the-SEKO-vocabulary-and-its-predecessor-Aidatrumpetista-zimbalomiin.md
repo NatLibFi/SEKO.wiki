@@ -1,7 +1,10 @@
-History of the SEKO vocabulary
 # Luumu-ryhmä
+Specialist group on music metadata established in 1995 and incorporated into the Muusa group in 2017. 
+Homepage: [Kansallinen musiikin luettelointi- ja sisällönkuvailuryhmä Luumu](https://wiki.helsinki.fi/pages/viewpage.action?pageId=154141424)
 
-[Luumi meeting memo 1995-10-05](https://wiki.helsinki.fi/pages/viewinfo.action?pageId=209520055)
+Here is a compilation of the decisions by the Luumu and Muusa Groups related to the instrument vocabulary.
+
+## [Luumu meeting memos 1995-10-05](https://wiki.helsinki.fi/pages/viewinfo.action?pageId=209520055)
 
 First decisions to establish a vocabulary by the LUUMU-group with the name "Aidatrumpetista zimbalomiin"
 
@@ -55,8 +58,6 @@ Plans:
 
 - Todettiin, että musiikkisanastossa termi **baritoni** tarkoittaa äänialaa, **barytoni** täsmällistä jousisoitinta (jolle mm. Haydn sävelsi lukuisia teoksia).
 
----
-
 ## [LUUMU meetings 21-30](https://wiki.helsinki.fi/display/LUUMU/Kokoukset+21-30)
 
 ### Meeting: 25 (3:1997) 9.10.1997
@@ -64,9 +65,9 @@ Plans:
 #### Soittimien nimien ohjeluettelo
 
 - Työtä on tehty hiljakseen, erityisesti Riitta Tingander on koonnut valtavan määrän etnosoittimien nimiä. 
-  Työ on kuitenkin lykkääntynyt muiden kiireiden takia ja saattaa lykkääntyä edelleen. 
-  Todettiin, että Luumu-ryhmä joutuu ottamaan vastuun melko hankalista periaatepäätöksistä. 
-  Todettiin, että kaikkein harvinaisimmat nimet voidaan ottaa luetteloon myös liitteenä.
+- Työ on kuitenkin lykkääntynyt muiden kiireiden takia ja saattaa lykkääntyä edelleen. 
+- Todettiin, että Luumu-ryhmä joutuu ottamaan vastuun melko hankalista periaatepäätöksistä. 
+- Todettiin, että kaikkein harvinaisimmat nimet voidaan ottaa luetteloon myös liitteenä.
 
 ### Meeting: 27 (1:1998)  26.5.1998
 
@@ -100,88 +101,88 @@ Tapauksia, joissa termillä on useampi kuin yksi merkitys, käsitellään vielä
 Todettiin, että Yleisradiossa ollaan myös tekemässä vastaavaa sanastoa. Sovittiin, että Ylessä pyritään sopeuttamaan omat ratkaisut Luumu-ryhmän jatkossa tekemiin ratkaisuihin, jotta sanastot ovat pitkälle yhdenmukaisia.
 
 Ohjeluettelon aikataulusta sovittiin seuraavaa: 
-(1) täydennykset toimitetaan Heikki Poroilalle 15.8 mennessä. 
-(2) HP tekee elokuun aikana ehdotuksen Luumu-ryhmälle, joka 
-(3) käsittelee ehdotuksen yksityiskohtaisesti syyskuun aikana pidettävässä kokouksessa. 
-(4) Painettu julkaisu tehdään vuoden 1998 aikana. 
-(5) Ohjeluettelo julkaistaan myös elektronisessa muodossa.
-
+1. täydennykset toimitetaan Heikki Poroilalle 15.8 mennessä. 
+2. HP tekee elokuun aikana ehdotuksen Luumu-ryhmälle, joka 
+3. käsittelee ehdotuksen yksityiskohtaisesti syyskuun aikana pidettävässä kokouksessa. 
+4. Painettu julkaisu tehdään vuoden 1998 aikana. 
+5. Ohjeluettelo julkaistaan myös elektronisessa muodossa.
 
 ### Meeting: 28 (2:1998) 9.10.1998
 
-####1. Ohjeluettelo soittimien nimistä
+#### 1. Ohjeluettelo soittimien nimistä
 
 Jatkettiin käsittelyä HP:n alustavan ehdotuksen ja siihen tehtyjen kommenttien pohjalta. Sovittiin seuraavista yleisistä ja erityisistä asioista (mukana ei ole ihan kaikkia yksittäisiä termejä):
-(1) Pohditaan, voisiko arabialaisen kulttuurin soittimien nimistöä standardoida toisistaan vain hiukan poikkeavien termien osalta.
-(2) Lisätään viittausmerkki **F** myös tekstin sisällä oleviin päätermeihin.
-(3) Johdonmukaistetaan termien “käytetty” ja “käyttävä” käyttöä. Näiden termien semanttisesta merkityksestä ei päästä ryhmässä yksimielisyyteen, joten pyritään kiertämään niitä mahdollisimman paljon.
-(4) Harmonikkanuottien yhteydessä voidaan käyttää lisätermeinä ilmaisuja **pianoharmonikka**, **näppäinharmonikka** jne.
-(5) Lyhenneluettelo myös liitteeksi, ei pelkästään hakemistoon. Populaarimusiikkilyhenteiden rinnalle liitteisiin myös taidemusiikissa käytetyt lyhenteet (Maaria vastaa).
-(6) Lisätään termi **“rummut”** (drums, batterie jne.) yksimuotoisen **“rumpu”**-termin rinnalle.
-(7) Lisätään itsenäinen **“soittotyylit”**-kategoria, johon tulevat ainakin **barrelhouse**, **hawaijikitara**, **slidekitara** ja **ääneslaulu**.
-(8) Erilaiset **tehosteääni**-soittimet täytyy määritellä selkeämmin.
-(9) Täsmälleen samalla tavalla kirjoitettavat soittimen nimet voidaan erottaa toisistaan sulkeissa olevalla täsmenteellä, 
+1. Pohditaan, voisiko arabialaisen kulttuurin soittimien nimistöä standardoida toisistaan vain hiukan poikkeavien termien osalta.
+2. Lisätään viittausmerkki **F** myös tekstin sisällä oleviin päätermeihin.
+3. Johdonmukaistetaan termien “käytetty” ja “käyttävä” käyttöä. Näiden termien semanttisesta merkityksestä ei päästä ryhmässä yksimielisyyteen, joten pyritään kiertämään niitä mahdollisimman paljon.
+4. Harmonikkanuottien yhteydessä voidaan käyttää lisätermeinä ilmaisuja **pianoharmonikka**, **näppäinharmonikka** jne.
+5. Lyhenneluettelo myös liitteeksi, ei pelkästään hakemistoon. Populaarimusiikkilyhenteiden rinnalle liitteisiin myös taidemusiikissa käytetyt lyhenteet (Maaria vastaa).
+6. Lisätään termi **“rummut”** (drums, batterie jne.) yksimuotoisen **“rumpu”**-termin rinnalle.
+7. Lisätään itsenäinen **“soittotyylit”**-kategoria, johon tulevat ainakin **barrelhouse**, **hawaijikitara**, **slidekitara** ja **ääneslaulu**.
+8. Erilaiset **tehosteääni**-soittimet täytyy määritellä selkeämmin.
+9. Täsmälleen samalla tavalla kirjoitettavat soittimen nimet voidaan erottaa toisistaan sulkeissa olevalla täsmenteellä, 
     esim. “**tar (luuttu)**, **tar (tamburiini)**”. Täsmenne on erottamaton osa itse termiä.
-(10) Määritellään **“hammasidiofonit”** kuluttajaystävällisemmin **“rytmisoittimiksi”**.
-(11) Otettiin listalta pois **C-melody sax** lisäterminä.
-(12) Todettiin, että "**chuniri**" ja "**chonguri**" on translitteroitava "**tšuniri**" ja "**tšonguri**".
-(13) Poistettiin termi "**country-kitara**" mutta lisättiin termi "**akustinen kitara**", jolla tarkoitetaan  muita akustisia kitaroita kuin ns. klassista kitaraa.
-(14) Päätettiin muuttaa "**didjeridu**" muotoon "**didgerido**", joka on Groven käyttämä muoto.
-(15) Muutettiin "**güiro**" muotoon "**guiro**", jottei synny ääntämisestä väärinkäsitystä.
-(16) Irrotettiin "**harpun**" alta itsenäiseksi termiksi "**kelttiläinen harppu**", jonka lisätermejä ovat **cláirseach**, **clàrsach**.
-(17) Muutettiin "**kamanche**" muotoon "**kamanja**".
-(18) Itsenäistettiin termi "**mandola**" lisätermiksi tarkoittamaan matalaäänistä mandoliinia. Lyhenne on "**mand**".
-(19) Siirrettiin "**player piano**" lisätermiksi, pääterminä on "**automaattipianot**" 
+10. Määritellään **“hammasidiofonit”** kuluttajaystävällisemmin **“rytmisoittimiksi”**.
+11. Otettiin listalta pois **C-melody sax** lisäterminä.
+12. Todettiin, että "**chuniri**" ja "**chonguri**" on translitteroitava "**tšuniri**" ja "**tšonguri**".
+13. Poistettiin termi "**country-kitara**" mutta lisättiin termi "**akustinen kitara**", jolla tarkoitetaan  muita akustisia kitaroita kuin ns. klassista kitaraa.
+14. Päätettiin muuttaa "**didjeridu**" muotoon "**didgerido**", joka on Groven käyttämä muoto.
+15. Muutettiin "**güiro**" muotoon "**guiro**", jottei synny ääntämisestä väärinkäsitystä.
+16. Irrotettiin "**harpun**" alta itsenäiseksi termiksi "**kelttiläinen harppu**", jonka lisätermejä ovat **cláirseach**, **clàrsach**.
+17. Muutettiin "**kamanche**" muotoon "**kamanja**".
+18. Itsenäistettiin termi "**mandola**" lisätermiksi tarkoittamaan matalaäänistä mandoliinia. Lyhenne on "**mand**".
+19. Siirrettiin "**player piano**" lisätermiksi, pääterminä on "**automaattipianot**" 
      Myös "**pianola**" on lisätermi, jolla on joissakin maissa myös yleistermin merkitys.
-(20) Siirrettiin "**bodhran**" itsenäiseksi termiksi tamburiinien ryhmästä.
-(21) Sellaisia tilapäisiä lyömäsoittimia kuten **riivinrautaa** tai **matkalaukkua** ei merkitä asiasanoina, mutta ne voidaan merkitä huomautustietoihin.
-(22) Todettiin erilaisista sähköpianoista, että alunperin soittimessa oli kielet, joiden ääni vahvistettiin sähköisesti. 
+20. Siirrettiin "**bodhran**" itsenäiseksi termiksi tamburiinien ryhmästä.
+21. Sellaisia tilapäisiä lyömäsoittimia kuten **riivinrautaa** tai **matkalaukkua** ei merkitä asiasanoina, mutta ne voidaan merkitä huomautustietoihin.
+22. Todettiin erilaisista sähköpianoista, että alunperin soittimessa oli kielet, joiden ääni vahvistettiin sähköisesti. 
      Myöhemmin ja nykyään soitin on yleensä täysin elektroninen, jolloin sitä voidaan pitää lähinnä erikoistuneena syntetisaattorina, 
      jolla imitoidaan alkuperäisen sähköpianon tai oikean pianon ääntä. Koska julkaisuissa olevista tiedoista ei välttämättä voi päätellä, 
      onko kyseessä aito sähköpiano vain elektroninen nykymuoto, tätä erottelua ei suositella tehtäväksi.
-(23) Muutetaan termi "**dulcian**" Otavankin käyttämään saksankieliseen muotoon "**Dulzian**".
-(24) "**Lyra viol**" muutetaan viittaamaan **viola da gambaan**, ei kontrabassoon. Gamba-perheen terminologiaa täsmennetään.
+23. Muutetaan termi "**dulcian**" Otavankin käyttämään saksankieliseen muotoon "**Dulzian**".
+24. "**Lyra viol**" muutetaan viittaamaan **viola da gambaan**, ei kontrabassoon. Gamba-perheen terminologiaa täsmennetään.
 
-[Tästä eteenpäin muistio perustuu Kyösti Mäkelän tekstiin.]
-(25) Lisätään "**huilun**" selityksiin teksti: Termiä käytetään myös C‑vireisestä poikkihuilusta erotuksena nokkahuiluista ja muista poikkihuiluista.
-(26) "**Tubular bells**" termin "**kellopeli**" alle, pois "**kellot**"-termistä.
-(27) **Kitarasyntetisaattori**: Populaarimusiikissa käytettävä lyhenne on **g‑synt**.
-(28) **Klaveerin** määritelmä verrattuna kosketinsoittimet‑termiin on liian väljä, se olisi syytä rajata vain ns. taidemusiikkiin.
-(29) **Kontratenorin** määritelmään lisäys: _"...tenoria korkeampi miesääni (vastaa yleensä alttoa)"_.
-(30) **Kosketinsoitinsyntetisaattori**: poistetaan merkkitiedot hyväksytyistä alatermeistä. Lisätään _"Populaarimusiikissa lyhenne synt"_.
-(31) Poistetaan "**käsikellon**" jälkimmäinen määrittelylause.
-(32) "**lu sheng**", termin "**sheng**" lisätermiksi.
-(33) **Mandoliinin** populaarimusiikkilyhenne on **mand**. "**Mandola**" on matala-ääninen mandoliini.
-(34) "**Manzello**" on puinen saksofoni.
-(35) "**Marimban**" määritelmään “yleismusiikista” lisätään maininta kansanmusiikeista.
-(36) "**Mbira**" on afrikkalainen sormipiano (nimi on esiintynyt myös itä‑afrikkalaisessa musiikissa.
-(37) **Melodika** on “soitettava, päästäpuhallettava...”.
-(38) "**Minimoog**" poistetaan termiluettelosta, samoin "**Moog**".
-(39) "**Munniharppu**", lisätään viitetermi "**suuharppu**".
-(40) Onko termi "**mäntyhuilu**" välttämätön, vrt. **petäjähuilu**. Riittäisikö termi "**puuhuilu**"?
-(41) "**Oboe**" on _"vastakkain värisevällä lehdykkä.."_.
-(42) "**Petäjäpilli**" muutetaan **pilliksi**, ei kai liene niin tärkeää, onko mäntyä, kuuusta, koivua...
-(43) "**Puhallinsyntetisaattorin**" lyhenne on **ww‑synt** tai **brass‑synt**, puhallustavasta riippuen.
-(44) Mietittävä termien "**pusle**" ja "**pusline**" suhde.
-(45) **Rumpujen** määritelmä: _"useista rummuista, high hatista ja symbaaleista koostuva, yhden soittajan soittimisto, "**rumpusetti**", 
+//_Tästä eteenpäin muistio perustuu Kyösti Mäkelän tekstiin._//
+
+25. Lisätään "**huilun**" selityksiin teksti: Termiä käytetään myös C‑vireisestä poikkihuilusta erotuksena nokkahuiluista ja muista poikkihuiluista.
+26. "**Tubular bells**" termin "**kellopeli**" alle, pois "**kellot**"-termistä.
+27. **Kitarasyntetisaattori**: Populaarimusiikissa käytettävä lyhenne on **g‑synt**.
+28. **Klaveerin** määritelmä verrattuna kosketinsoittimet‑termiin on liian väljä, se olisi syytä rajata vain ns. taidemusiikkiin.
+29. **Kontratenorin** määritelmään lisäys: _"...tenoria korkeampi miesääni (vastaa yleensä alttoa)"_.
+30. **Kosketinsoitinsyntetisaattori**: poistetaan merkkitiedot hyväksytyistä alatermeistä. Lisätään _"Populaarimusiikissa lyhenne synt"_.
+31. Poistetaan "**käsikellon**" jälkimmäinen määrittelylause.
+32. "**lu sheng**", termin "**sheng**" lisätermiksi.
+33. **Mandoliinin** populaarimusiikkilyhenne on **mand**. "**Mandola**" on matala-ääninen mandoliini.
+34. "**Manzello**" on puinen saksofoni.
+35. "**Marimban**" määritelmään “yleismusiikista” lisätään maininta kansanmusiikeista.
+36. "**Mbira**" on afrikkalainen sormipiano (nimi on esiintynyt myös itä‑afrikkalaisessa musiikissa.
+37. **Melodika** on “soitettava, päästäpuhallettava...”.
+38. "**Minimoog**" poistetaan termiluettelosta, samoin "**Moog**".
+39. "**Munniharppu**", lisätään viitetermi "**suuharppu**".
+40. Onko termi "**mäntyhuilu**" välttämätön, vrt. **petäjähuilu**. Riittäisikö termi "**puuhuilu**"?
+41. "**Oboe**" on _"vastakkain värisevällä lehdykkä.."_.
+42. "**Petäjäpilli**" muutetaan **pilliksi**, ei kai liene niin tärkeää, onko mäntyä, kuuusta, koivua...
+43. "**Puhallinsyntetisaattorin**" lyhenne on **ww‑synt** tai **brass‑synt**, puhallustavasta riippuen.
+44. Mietittävä termien "**pusle**" ja "**pusline**" suhde.
+45. **Rumpujen** määritelmä: _"useista rummuista, high hatista ja symbaaleista koostuva, yhden soittajan soittimisto, "**rumpusetti**", 
      jonka populaarimusiikkilyhenne on **dr**. Yksittäisestä rummusta ei käytetä lyhennettä, korkeintaan **perc**. Rumpukoneesta voidaan käyttää lyhennettä **dr-synt**.
-(46) Saksofonien luetteloon lisätään "**kontrabassosaksofoni**" (vrt. kontrabassofagotti).
-(47) Onko "**sokusarv**" ns. trumpetti vai sarvi?
-(48) "**Sormiaukoton huilu**" muutetaan muotoon "**pitkähuilu**".
-(49) Ovatko "**suu-urut**" todella aina "**lehdykkäsoittimia**" vaiko myös todellisia **urkusoittimia**?
-(50) "**Symbaalit**": Telineeseen kiinnitetty lautanen, jota soitetaan palikalla tai "vispilöillä" (vrt. lautaset, joita soitetaan tavallisesti pareittain).
-(51) "**Sähköbasso**": Mikrofonein varustettu bassokitara tai kaiuton kontrabasso. Viittaustermeinä "**electric bass**" ja "**electric bass guitar**".
-(52) "**Sähköpianona** voidaan käyttää myös syntetisaattoria."
-(53) "**Sähköviulu**": Kiinteällä mikrofonilla varustettu viulu (vrt. sähkökitara).
-(54) "**Theremin**": _"...ondes martenot ‑soittimessa, mutta poikkeaa siitä soittotavaltaan..."_
-(55) "**Trautonium**": _"...sähkösoitin, jota soitetaan koskettimistolta. Mm. Hindemith... ja eritoten Oskar Sala ovat säveltäneet sille musiikkia"_.
-(56) Köpin oma näkemys: "**uillean pipes**" pitäisi olla vain "**säkkipilli**".
-(57) **Sellon** lyhenne populaarimusiikissa on **vc** (violoncello).
-(58) **Vibrafonin** lyhenne on **vib**.
-(59) "**Vichitra vina**", onko normaali "**vina**"?
-(60) "**Viola**" on portugalilainen nimitys säestyssoittimena käytettävälle **akustiselle kitaralle**.
-(61) "**Violone**": täsmennettävä, suhde kontrabassogambaan myös näkyviin.
-(62) **Alttoviulun** lyhenne populaarimusiikissa on **vla** (viola), lauluäänen **voc** (vocals).
+46. Saksofonien luetteloon lisätään "**kontrabassosaksofoni**" (vrt. kontrabassofagotti).
+47. Onko "**sokusarv**" ns. trumpetti vai sarvi?
+48. "**Sormiaukoton huilu**" muutetaan muotoon "**pitkähuilu**".
+49. Ovatko "**suu-urut**" todella aina "**lehdykkäsoittimia**" vaiko myös todellisia **urkusoittimia**?
+50. "**Symbaalit**": Telineeseen kiinnitetty lautanen, jota soitetaan palikalla tai "vispilöillä" (vrt. lautaset, joita soitetaan tavallisesti pareittain).
+51. "**Sähköbasso**": Mikrofonein varustettu bassokitara tai kaiuton kontrabasso. Viittaustermeinä "**electric bass**" ja "**electric bass guitar**".
+52. "**Sähköpianona** voidaan käyttää myös syntetisaattoria."
+53. "**Sähköviulu**": Kiinteällä mikrofonilla varustettu viulu (vrt. sähkökitara).
+54. "**Theremin**": _"...ondes martenot ‑soittimessa, mutta poikkeaa siitä soittotavaltaan..."_
+55. "**Trautonium**": _"...sähkösoitin, jota soitetaan koskettimistolta. Mm. Hindemith... ja eritoten Oskar Sala ovat säveltäneet sille musiikkia"_.
+56. Köpin oma näkemys: "**uillean pipes**" pitäisi olla vain "**säkkipilli**".
+57. **Sellon** lyhenne populaarimusiikissa on **vc** (violoncello).
+58. **Vibrafonin** lyhenne on **vib**.
+59. "**Vichitra vina**", onko normaali "**vina**"?
+60. "**Viola**" on portugalilainen nimitys säestyssoittimena käytettävälle **akustiselle kitaralle**.
+61. "**Violone**": täsmennettävä, suhde kontrabassogambaan myös näkyviin.
+62. **Alttoviulun** lyhenne populaarimusiikissa on **vla** (viola), lauluäänen **voc** (vocals).
 
 Lausunnonantajiksi sovittiin pyydettäväksi:
 - Timo Leisiö (Tampereen yliopisto), Seija Lappalainen (HY), Matti Koskiala, Alfonso Padilla, Eero Hämeenniemi, Riitta‑Liisa Joutenlahti (Sibelius‑Akatemia), Juha Henriksson (Pop‑jazz arkisto), Jonne Kullumäen kautta YLE ja Sibelius‑Akatemian kansanmusiikin osasto.
@@ -192,26 +193,25 @@ Lausunnonantajiksi sovittiin pyydettäväksi:
 
 ### Meeting 33 (22.5.2001)
 
-Lisäksi sovittiin, että hyväksytään termi **’kurkkulaulu’** sanastoon termin **’ääneslaulu’** korvaajaksi siitä huolimatta, että käsitettä määrittävät lähdejulkaisut (OIM, ’Suuri W&G’, New Grove jne.) suosivat jälkimmäistä tai siihen verrattavaa muunkielistä muotoa (esim. **’vocal harmonics’**). ’Kurkkulaulu’ vaikuttaa vakiintuneen yleiseen kielenkäyttöön tunnetuksi käsitteeksi riittävän selvästi.
+Lisäksi sovittiin, että hyväksytään termi **’kurkkulaulu’** sanastoon termin **’ääneslaulu’** korvaajaksi siitä huolimatta, että käsitettä määrittävät lähdejulkaisut (OIM, ’Suuri W&G’, New Grove jne.) suosivat jälkimmäistä tai siihen verrattavaa muunkielistä muotoa (esim. **’vocal harmonics’**). ’**Kurkkulaulu**’ vaikuttaa vakiintuneen yleiseen kielenkäyttöön tunnetuksi käsitteeksi riittävän selvästi.
 
 
 ### Meeting 35  (18.10.2002)
 
 - Soittimien nimien ohjeluetteloon on tullut jonkin verran ehdotuksia, joista hyväksyttiin barokkisoittimiin liittyvä nippu korjausehdotuksia 
-  (clarino, teorbi, virginaali, spinetti, sinkki, alttonokkahuilu).
+  (**clarino**, **teorbi**, **virginaali**, **spinetti**, **sinkki**, **alttonokkahuilu**).
 - Suomen kurkkulaulajien puheenjohtaja Sauli Heikkilä on ehdottanut, että "**ääneslaulun**" korvaavana terminä pitäisi olla "**yläsävellaulu**", joka on laajempi käsite kuin "**kurkkulaulu**". Luumu-ryhmä ei kuitenkaan pitänyt tätä tulkintaa välttämättä oikeana.
 
 ### Meeting 37 (1/2004) 17.2.2004
 
 Päätettiin laajan hakuteoskeskustelun päätteeksi, että taidemusiikin nimenmuotojen valinnassa käytetään hakuteoksia seuraavassa järjestyksessä ja seuraavilla tavoilla (populaarimusiikin puolella käytetään alan omia hakuteoksia):
 
-(1) Otavan iso musiikkitietosanakirja
-(2) Suuri musiikkitietosanakirja niiden nimien osalta, jotka eivät löydy Otavasta
-(3) Grove’s Dictionary, jos nimeä ei löydy Otavasta tai Suuresta musiikkitietosanakirjasta
-(4) MGG Groven sijasta, jos nimi on saksalaisperäinen ja hakuteosten välillä on ristiriitaa
-(5) Kaikki translitteroitavat nimet harkitaan tapaus kerrallaan
-(6) Kiinan kielen translitteroinnin periaatteisiin ryhdytään etsimään kansallista linjausta; Kyösti Mäkelä kirjoittaa asiasta Luumu-foorumille.
-
+1. Otavan iso musiikkitietosanakirja
+2. Suuri musiikkitietosanakirja niiden nimien osalta, jotka eivät löydy Otavasta
+3. Grove’s Dictionary, jos nimeä ei löydy Otavasta tai Suuresta musiikkitietosanakirjasta
+4. MGG Groven sijasta, jos nimi on saksalaisperäinen ja hakuteosten välillä on ristiriitaa
+5. Kaikki translitteroitavat nimet harkitaan tapaus kerrallaan
+6. Kiinan kielen translitteroinnin periaatteisiin ryhdytään etsimään kansallista linjausta; Kyösti Mäkelä kirjoittaa asiasta Luumu-foorumille.
 
 ### Meeting 39 (3/2004) 1.10.2004
 
@@ -225,7 +225,7 @@ Hyväksyttiin soitinnimiluetteloon **oboe d’amore** itsenäisenä soittimena. 
 ### Meeting 42 (1/2006) 7.4.2006
 https://wiki.helsinki.fi/display/LUUMU/Kokous+42
 
-Soitinnimiluettelo Aidatrumpetista zimbalomiin on tarkoitus siirtää samalla tavalla tietokantamuotoon vielä tämän kevään aikana.
+Soitinnimiluettelo _Aidatrumpetista zimbalomiin_ on tarkoitus siirtää samalla tavalla tietokantamuotoon vielä tämän kevään aikana.
 
 ### Meeting 44 (1/2007) 19.1.2007
 https://wiki.helsinki.fi/display/LUUMU/Kokous+44
@@ -239,7 +239,7 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+45
 
 #### 6. Muita asioita
 
-Hyväksyttiin soitinnimiluetteloon puhallinsoitin **bassanello** (monikossa bassanelli).
+Hyväksyttiin soitinnimiluetteloon puhallinsoitin **bassanello** (monikossa **bassanelli**).
 
 ### Meeting 46 (1/2008) 27.11.2008
 https://wiki.helsinki.fi/display/LUUMU/Kokous+46
@@ -256,7 +256,7 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+46
 https://wiki.helsinki.fi/display/LUUMU/Kokous+47
 
 #### Päätettiin hyväksyä soitinnimiluetteloon seuraavat:
-- **bugarabu** (eteläisessä Senegalissa ja Gambiassa käytettävä neljän rummun muodostama setti; bougaroubou; boucarabou; Búgarabu)
+- **bugarabu** (eteläisessä Senegalissa ja Gambiassa käytettävä neljän rummun muodostama setti; **bougaroubou**; **boucarabou**; **Búgarabu**)
 - **claviola** (nimitys kahdelle historialliselle 1800-luvun kosketinsoittimelle, joiden keksijöinä mainitaan Papelard ja Crawford; soittimissa vasarat lyövät ohuita teräslevyjä)
 - **claviola (Hohner)** (Melodican ja harmonikan ominaisuuksia yhdistelevä soitin 1950- ja 1960-luvuilta).
 - **claviole** (John Isaac Hawkinsin jousi- ja kosketinsoittimen yhdistelmä).
@@ -268,7 +268,6 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+48
 - Kansalliskirjaston ASTERI-auktoriteettitietokantaa ryhdytään rakentamaan ilmeisesti jo vuoden 2011 aikana. 
 - Todettiin, että koska musiikin puolella on työtä tehty jo pitkään (Hankalat musiikkinimet, Soitinnimien ohjeluettelo ja yksittäiset yhtenäistettyjen nimekkeiden ohjeluettelot), on välttämätöntä, että Luumu-ryhmän edustaja osallistuu ASTERIn suunnitteluun. Päätettiin lähettää tätä osallistumista koskeva esitys Kansalliskirjastoon.
 - Päätettiin suositella Soitinnimien ohjeluetteloon termiä **C-melodiasaksofoni**. Sen lyhenteenä funktiomerkinnöissä on **sax**, mutta kentässä 511 voidaan käyttää myös muotoa **C-sax**.
-
 
 ### Meeting 49 (2/2011) 31.3.2011
 https://wiki.helsinki.fi/display/LUUMU/Kokous+49
@@ -298,41 +297,44 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+53
 
 Ulla Ikäheimon pyynnöstä keskusteltiin viittaussuhteiden luomisesta Aidatrumpetista zimbalomiin –soitinnimiluettelon termeille. Todettiin, että luettelon termit ovat käytettävissä asiasanojen tapaan, mutta niiden  koneellinen käyttö ja integroitavuus muihin järjestelmiin (esim. Muso) edellyttäisi suhteiden määrittämistä kuten Musa-asiasanastossa. Todettiin, että kyse on suuritöisestä projektista, joka olisi resursoitava ennen siihen ryhtymistä.
 
-**jalkiocembalo**
-   Cembalo, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten.
-   LT cembalo
-   KT pedaalicembalo
-   KT pedal harpsichord
+    **jalkiocembalo**
+       Cembalo, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten.
+       LT cembalo
+       KT pedaalicembalo
+       KT pedal harpsichord
+    
+    **jalkioklavikordi**
+       Klavikordi, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten.
+       LT klavikordi
+       KT pedaaliklavikordi
+       KT pedal clavichord
+    
+    **jalkiopiano**
+       Piano, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten. 
+       Termiä käytetään sekä soittimista, joissa jalkio on pysyvä rakenteellinen osa että tilapäisistä ratkaisuista, 
+       joissa sormiolla soitetaan yhtä ja jalkiolla toista pianoa.
+       LT piano
+       KT pedaalipiano
+       KT pedal piano
+       KT piano-pédalier
+       KT Pedalflügel
+    
+    **jalkiosähköurut**
+       Yleisnimi sähköuruille, jonka bassoääniä soitetaan jalkiolla.
+       LT sähköurut
+       KT pedaalisähköurut
+    
+    **soiva kulho**
+       KT Himalayan bowls
+       KT laulava kulho
+       KT rin gongs
+       KT singing bowls
+       KT soiva kello
+       KT soiva malja
+       KT suzu gongs
+       KT Tibetan bowls
+       KT äänimalja
 
-**jalkioklavikordi**
-   Klavikordi, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten.
-   LT klavikordi
-   KT pedaaliklavikordi
-   KT pedal clavichord
-
-**jalkiopiano**
-   Piano, johon on yhdistetty erillinen jalkio bassoäänten soittamista varten. Termiä käytetään sekä soittimista, joissa jalkio on pysyvä rakenteellinen osa että tilapäisistä ratkaisuista, joissa sormiolla soitetaan yhtä ja jalkiolla toista pianoa.
-   LT piano
-   KT pedaalipiano
-   KT pedal piano
-   KT piano-pédalier
-   KT Pedalflügel
-
-**jalkiosähköurut**
-   Yleisnimi sähköuruille, jonka bassoääniä soitetaan jalkiolla.
-   LT sähköurut
-   KT pedaalisähköurut
-
-**soiva kulho**
-   KT Himalayan bowls
-   KT laulava kulho
-   KT rin gongs
-   KT singing bowls
-   KT soiva kello
-   KT soiva malja
-   KT suzu gongs
-   KT Tibetan bowls
-   KT äänimalja
 
 ### Meeting 54 (1/2014) 28.10.2014
 https://wiki.helsinki.fi/display/LUUMU/Kokous+54
@@ -341,12 +343,12 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+54
 
 Todettiin edellisen kokouksen jälkeen Luumu-foorumilla hyväksytyiksi tulleet soitin- ja ”hankalat musiikkinimet”:
 
-**vitar**
-   KT vi-tar
-   KT Vi-Tar
-   KT vitar electronic violin
-
-**tenoritorvi**
+    **vitar**
+       KT vi-tar
+       KT Vi-Tar
+       KT vitar electronic violin
+    
+    **tenoritorvi**
 
 #### 6. Soitinnimiluettelo MUSAan ja Fintoon
 
@@ -372,11 +374,11 @@ Sovittiin, että Tyyri jatkaa työtä ja että ontologian rakenteen luomiseksi t
 
 #### 5. Hyväksytyt musiikkiasiasanat ja soitintermit
 
-**hekkelfoni**
-   Wilhelm Heckelin 1904 kehittämä barytonirekisterin oboesoitin, joka soi oktaavia matalammalta kuin oboe. (Otavan iso musiikkitietosanakirja)
-   KT Heckelphon
-   KT heckelphone
-   KT heckelfoni
+    **hekkelfoni**
+       Wilhelm Heckelin 1904 kehittämä barytonirekisterin oboesoitin, joka soi oktaavia matalammalta kuin oboe. (Otavan iso musiikkitietosanakirja)
+       KT Heckelphon
+       KT heckelphone
+       KT heckelfoni
 
 
 ### Meeting: 57 (2/2015) 3.2.2015
@@ -384,9 +386,9 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+57
 
 #### 3. Hyväksytyt soitintermit
 
-**ngoni**
-   Länsiafrikkalainen kielisoitin (Wikipedia)
-   KT n’goni
+    **ngoni**
+       Länsiafrikkalainen kielisoitin (Wikipedia)
+       KT n’goni
 
 ### Meeting: 60 (5/2015) 28.4.2015
 https://wiki.helsinki.fi/display/LUUMU/Kokous+60
@@ -424,24 +426,24 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+63
 
 #### 6. Hyväksytyt soitinnimet
 
-**handpan**
-   KT Cupola
-   KT Hang
-   KT Halo
-   KT kupola
-   KT Rammerdrum
-   RT steel-rumpu
-   LT rumpu
-
-**omniwerk** 
-   **Lautenwerkin** (luuttucembalo) ja **viola organistan** (jousiklaveeri) kaksisormioinen yhdistelmä.
-   LT kosketinsoittimet
-
-**vitar**
-   1970-luvulla kehitetty lasikuituinen sähköviulu, jossa on monipuoliset äänensäätömahdollisuudet.
-   KT vi-tar
-   KT Vi-tar
-   KT vitar electronic violin
+    **handpan**
+       KT Cupola
+       KT Hang
+       KT Halo
+       KT kupola
+       KT Rammerdrum
+       RT steel-rumpu
+       LT rumpu
+    
+    **omniwerk** 
+       **Lautenwerkin** (luuttucembalo) ja **viola organistan** (jousiklaveeri) kaksisormioinen yhdistelmä.
+       LT kosketinsoittimet
+    
+        **vitar**
+           1970-luvulla kehitetty lasikuituinen sähköviulu, jossa on monipuoliset äänensäätömahdollisuudet.
+           KT vi-tar
+           KT Vi-tar
+           KT vitar electronic violin
 
 ### Meeting: 64 (3/2016) 28.9.2016
 https://wiki.helsinki.fi/display/LUUMU/Kokous+64
@@ -451,7 +453,7 @@ https://wiki.helsinki.fi/display/LUUMU/Kokous+64
 Todettiin, että Suomalainen esityskokoonpanosanasto SEKO on julkaistu osoitteessa https://finto.fi/seko/fi/, ja että sen edeltäjä Aidatrumpetista Zimbalomiin poistetaan käytöstä hallitusti. 
 Päätettiin, että Haataja laatii julkaisusta tiedotteen, jossa mainitaan uuden sanaston palauteosoite ja keskustelumahdollisuus Luumu-foorumilla, ja jota jaetaan kattavasti eri ammattilaisverkostoissa (Alfons, ME-luetteloijat, Kirjastot.fi, Luumu-foorumi, Luumu-ryhmän jäsenten omat verkostot ym.).
 
-// toim. huom. julkaisu löytyy Internet Archiven Wayback machinestä: [Selaa hakusanoja](https://web.archive.org/web/20170617153158/http://www2.kirjastot.fi/fi-FI/musiikki/soitinnimet/TermList.aspx)
+// toim. huom. Poistettu julkaisu löytyy Internet Archiven Wayback machinestä: [Selaa hakusanoja](https://web.archive.org/web/20170617153158/http://www2.kirjastot.fi/fi-FI/musiikki/soitinnimet/TermList.aspx)
 
 #### 4. Erikoismerkit SEKOssa
 
@@ -472,58 +474,58 @@ Päätettiin, että Viitamies vertaa funktiolistaa Metatietosanaston Toimijoiden
 
 #### 9. Hyväksytyt soitinnimet
 
-**jousiklaveri**
-   YK soittimet
-   KT Bogenflügel
-   KT celestinette
-   KT clavecin-vielle
-   KT claviol
-   KT xänorphica
-   KT wheel harp
-
-**rytmilauta**
-   YK rumpu
-   KT kickbox
-   KT kick box
-   KT rhythm stompbox
-   KT rhythm stomp box
-   KT stompbox
-   KT stomp box
-   HUOMAUTUS
-   Jalalla soitettava puinen laatikko, jota naputetaan tai tampataan kengänpohjalla.
-   Ei tule sekoittaa efektipedaaliin, joista osasta käytetään englanniksi samaa nimitystä.
+    **jousiklaveri**
+       YK soittimet
+       KT Bogenflügel
+       KT celestinette
+       KT clavecin-vielle
+       KT claviol
+       KT xänorphica
+       KT wheel harp
+    
+    **rytmilauta**
+       YK rumpu
+       KT kickbox
+       KT kick box
+       KT rhythm stompbox
+       KT rhythm stomp box
+       KT stompbox
+       KT stomp box
+       HUOMAUTUS
+       Jalalla soitettava puinen laatikko, jota naputetaan tai tampataan kengänpohjalla.
+       Ei tule sekoittaa efektipedaaliin, joista osasta käytetään englanniksi samaa nimitystä.
 
 ### Meeting: 65 (4/2016) 24.10.2016
 https://wiki.helsinki.fi/display/LUUMU/Kokous+65
 
 #### 9. Hyväksytyt SEKO-soitintermit 
- § = kyseinen rivi on jo Sekossa; à = termimuutos; muut rivit ovat lisäyksiä:
-
-**ashiko**
-   Afrikkalainen katkaistun kartion muotoinen rumpu, jonka alapää on avoin.
-   KT  ašiko
-   LT   rumpu
-
-**cajón§ **
-   KT   caja de tapeo
-   KT   cajón de tapeo
-   KT   tapeador
-   LT   rumpu§   à LT laatikkorumpu
-
-**jalkioharmoni**
-   Yksi- tai kaksisormioinen harmoni, jossa on myös jalkio.
-   KT   jalkioharmooni
-   LT   harmoni
-
-**kellopeliklaveri§ **
-   KT   Stahlklavier
-
-**laatikkorumpu**
-   ST   cajón
-   ST   rytmilauta
-
-**rytmilauta§**
-   LT   rumpu§   à LT laatikkorumpu
+    § = kyseinen rivi on jo Sekossa; à = termimuutos; muut rivit ovat lisäyksiä:
+    
+    **ashiko**
+       Afrikkalainen katkaistun kartion muotoinen rumpu, jonka alapää on avoin.
+       KT  ašiko
+       LT   rumpu
+    
+    **cajón§ **
+       KT   caja de tapeo
+       KT   cajón de tapeo
+       KT   tapeador
+       LT   rumpu§   à LT laatikkorumpu
+    
+    **jalkioharmoni**
+       Yksi- tai kaksisormioinen harmoni, jossa on myös jalkio.
+       KT   jalkioharmooni
+       LT   harmoni
+    
+    **kellopeliklaveri§ **
+       KT   Stahlklavier
+    
+    **laatikkorumpu**
+       ST   cajón
+       ST   rytmilauta
+    
+    **rytmilauta§**
+       LT   rumpu§   à LT laatikkorumpu
 
 Meeting: 66 (1/2017) 31.10.2017
 https://wiki.helsinki.fi/display/LUUMU/Kokous+66
