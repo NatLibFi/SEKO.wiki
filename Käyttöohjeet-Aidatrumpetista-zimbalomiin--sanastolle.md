@@ -57,61 +57,61 @@ Varsinkin populaarimusiikkiäänitteissä esiintyy usein soittimina normaalisti 
 # Lähdeluettelo
 Termien etsinnässä ja ratkaisujen tekemisessä on käytetty suurta määrää erilaisia apuvälineitä. Lähdeluetteloon on koottu lähinnä sellaiset teokset, joiden pohjalta on tehty konkreettisia ratkaisuja.
 
-Anoyanakis, Fivos
-Greek popular musical instruments. – Athens : Melissa, 1991. – ISBN 960-204-004-1.
+Anoyanakis, Fivos.
+**Greek popular musical instruments.** – Athens : Melissa, 1991. – ISBN 960-204-004-1.
 
-Baines, Anthony
-The Oxford companion to musical instruments. – Oxford : Oxford University Press. 1992. – ISBN 0-19-311334-1.
+Baines, Anthony.
+**The Oxford companion to musical instruments.** – Oxford : Oxford University Press. 1992. – ISBN 0-19-311334-1.
 
-Brodin, Gereon
-Musiikkisanakirja. - Helsinki : Otava, 1980. - ISBN 951-1-05506-2.
+Brodin, Gereon.
+**Musiikkisanakirja.** - Helsinki : Otava, 1980. - ISBN 951-1-05506-2.
 
-Helistö, Paavo
-Klaneetti – suomalaisen kansanklarinetin vaiheita. – Kaustinen : Kansanmusiikki-instituutti, 1988. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 27). – ISBN 951-9268-07- 3.
+Helistö, Paavo.
+**Klaneetti – suomalaisen kansanklarinetin vaiheita.** – Kaustinen : Kansanmusiikki-instituutti, 1988. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 27). – ISBN 951-9268-07- 3.
 
-Hopkin, Bart
-Gravikords, Whirlies & Pyrophones : experimental musical instruments. – Roslyn : Ellipsis Arts, 1996. – ISBN 1-5596138-2-3.
+Hopkin, Bart.
+**Gravikords, Whirlies & Pyrophones : experimental musical instruments.** – Roslyn : Ellipsis Arts, 1996. – ISBN 1-5596138-2-3.
 
-Kolehmainen, Ilkka
-Suomalaiset kansansoittimet. – Julkaisussa: Kansanmusiikki 1980:2, s. 2 - 10.
+Kolehmainen, Ilkka.
+**Suomalaiset kansansoittimet.** – Julkaisussa: Kansanmusiikki 1980:2, s. 2 - 10.
 
-Kuitunen, Marja-Leena & Moisala, Pirkko
-Kansojen musiikkia. – Helsinki : Otava, 1986. – 951-1-080053-9.
+Kuitunen, Marja-Leena & Moisala, Pirkko. 
+**Kansojen musiikkia.** – Helsinki : Otava, 1986. – 951-1-080053-9.
 
-Leisiö, Timo
-Islamin maiden soittimia. – Helsinki : Suomalais-arabialainen yhdistys, 1979. – ISBN 951- 99173-8-1.
+Leisiö, Timo. 
+**Islamin maiden soittimia.** – Helsinki : Suomalais-arabialainen yhdistys, 1979. – ISBN 951- 99173-8-1.
 
-Leisiö, Timo
-Rapapallit ja lakuttimet : muinaissuomalaisia soittimia = Fornfinländska musikinstrument = Ancient Finnish musical instruments. – Kaustinen : Kansanmusiikki-instituutti, 1985. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 18). – ISBN 951-95411-5-2.
+Leisiö, Timo. 
+**Rapapallit ja lakuttimet : muinaissuomalaisia soittimia** = Fornfinländska musikinstrument = Ancient Finnish musical instruments. – Kaustinen : Kansanmusiikki-instituutti, 1985. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 18). – ISBN 951-95411-5-2.
 
-Leisiö, Timo
-Suomen ja Karjalan vanhakantaiset torvi- ja pillisoittimet I : nimistö, rakenteet ja historia. – Kaustinen : Kansanmusiikki-instituutti, 1983. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 12). – ISBN 951-95410-8-X.
+Leisiö, Timo. 
+**Suomen ja Karjalan vanhakantaiset torvi- ja pillisoittimet I : nimistö, rakenteet ja historia.** – Kaustinen : Kansanmusiikki-instituutti, 1983. – (Kansanmusiikki-instituutin julkaisuja, ISSN 0355-9270 ; 12). – ISBN 951-95410-8-X.
 
-McGowan, Chris & Pessanha, Ricardo
-The Billboard book of Brazilian music. – London : Guinness, 1991. – ISBN 0-85112-990-0.
+McGowan, Chris & Pessanha, Ricardo.
+**The Billboard book of Brazilian music.** – London : Guinness, 1991. – ISBN 0-85112-990-0.
 
-Massey, Reginald & Massey, Jamila
-The music of India. – London: Kahn & Averill, 1993. – ISBN 1-871082-50-1.
+Massey, Reginald & Massey, Jamila.
+**The music of India.** – London: Kahn & Averill, 1993. – ISBN 1-871082-50-1.
 
-Munrow, David
-Instruments of the Middle Ages and Renaissance. – London : Oxford University Press, 1976. – ISBN 0-19-321321-4.
+Munrow, David. 
+**Instruments of the Middle Ages and Renaissance.** – London : Oxford University Press, 1976. – ISBN 0-19-321321-4.
 
-Musical instruments of the world : an illustrated encyclopedia. – S.l. : Paddington Press, 1976. – ISBN 0-8467-0134-0.
+**Musical instruments of the world : an illustrated encyclopedia.** – S.l. : Paddington Press, 1976. – ISBN 0-8467-0134-0.
 
-The New Grove Dictionary of Musical Instruments / Edited by Stanley Sadie. – London : Macmillan Press, 1984. – ISBN 0-333-37878-4.
+**The New Grove Dictionary of Musical Instruments** / Edited by Stanley Sadie. – London : Macmillan Press, 1984. – ISBN 0-333-37878-4.
 
-Otavan iso musiikkitietosanakirja 1-5. – Helsinki : Otava, 1976-1979. – ISBN 951-1-02380-2.
+**Otavan iso musiikkitietosanakirja 1-5.** – Helsinki : Otava, 1976-1979. – ISBN 951-1-02380-2.
 
-Pratt, Keith
-Korean music : its history and its performance. – London : Faber & Faber, 1987. – ISBN 0-571-10081-3.
+Pratt, Keith. 
+**Korean music : its history and its performance.** – London : Faber & Faber, 1987. – ISBN 0-571-10081-3.
 
-Sachs, Curt
-The History of musical instruments. – London : J. M. Dent & Sons, 1978.
+Sachs, Curt. 
+**The History of musical instruments.** – London : J. M. Dent & Sons, 1978.
 
-Saunio, Ilpo & Immonen, Kalevi
-Pororumpu ja balalaikka : Neuvostoliiton kansojen musiikki. – Helsinki : Työväenmusiikki- instituutti, 1979. – ISBN 951-99237-5-6
+Saunio, Ilpo & Immonen, Kalevi.
+**Pororumpu ja balalaikka : Neuvostoliiton kansojen musiikki.** – Helsinki : Työväenmusiikki- instituutti, 1979. – ISBN 951-99237-5-6
 
-Suuri musiikkitietosanakirja 1-6. – Helsinki : Weilin & Göös, 1992. – ISBN 951-35-4724-8
+**Suuri musiikkitietosanakirja 1-6.** – Helsinki : Weilin & Göös, 1992. – ISBN 951-35-4724-8
 
-Waring, Dennis
-Folk instruments : make them and play them. – London : Hyperion Press, 1979. – 0-920534- 06-6.
+Waring, Dennis.
+**Folk instruments : make them and play them.** – London : Hyperion Press, 1979. – 0-920534- 06-6.
