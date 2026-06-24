@@ -5,15 +5,12 @@ If an ontology would work on a base for a music knowledge graph, many more relat
 One of the following  grouping would seem to form the top concepts for the ontology. 
 
 In the current Seko ontology at finto.fi the hierarchy view is not available at the top while viewing inside, you will discover it:  topConcept: **esittäjä** http://urn.fi/urn:nbn:fi:au:seko:01225 - **performer**
+- This is actually the same top concept as in LCMPT! As far as I see LCMPT has two top concepts.  Their narrower concepts differ a little from Seko.
+    - LCMPT topConcepts **ensemble** (mixed media is under here), **performer** ("mixed media" is under here, too, as well as "instrument")
+    - concepts under "performer" (an unspecified participant in a musical work):  [actor](http://id.loc.gov/authorities/performanceMediums/mp2013015004), [audience](http://id.loc.gov/authorities/performanceMediums/mp2013015033), [celebrant](http://id.loc.gov/authorities/performanceMediums/mp2013015117), [conductor](http://id.loc.gov/authorities/performanceMediums/mp2013015171), [dancer](http://id.loc.gov/authorities/performanceMediums/mp2013015202), [instrument](http://id.loc.gov/authorities/performanceMediums/mp2013015354), [mime](http://id.loc.gov/authorities/performanceMediums/mp2013015475), [mixed media](http://id.loc.gov/authorities/performanceMediums/mp2013015478), [signer](http://id.loc.gov/authorities/performanceMediums/mp2013015643), [voice](http://id.loc.gov/authorities/performanceMediums/mp2013015791)
 
-The **instruments** are at the third level: esittäjä > ääni > **soitin** [seko:00953](http://urn.fi/urn:nbn:fi:au:seko:00953).  The top level groups for instruments are: 
-- [automaattisoitin](https://finto.fi/seko/fi/page/00063) - mechanical instruments
-- [kalvosoitin](https://finto.fi/seko/fi/page/00458) - membranophones
-- [kielisoitin](https://finto.fi/seko/fi/page/00500) - strings
-- [kosketinsoitin](https://finto.fi/seko/fi/page/00543) - keyboards
-- [lyömäsoitin](https://finto.fi/seko/fi/page/00627) - percussions
-- [puhallinsoitin](https://finto.fi/seko/fi/page/00801) - winds
-- [sähkösoitin](https://finto.fi/seko/fi/page/01021) - electronic
+In Seko the **instruments** are at the third level: _esittäjä_ > _ääni_ > **_soitin_** [seko:00953](http://urn.fi/urn:nbn:fi:au:seko:00953).  The top level groups for instruments are: 
+- [automaattisoitin](https://finto.fi/seko/fi/page/00063) - mechanical instruments, - [kalvosoitin](https://finto.fi/seko/fi/page/00458) - membranophones,  [kielisoitin](https://finto.fi/seko/fi/page/00500) - strings, [kosketinsoitin](https://finto.fi/seko/fi/page/00543) - keyboards, [lyömäsoitin](https://finto.fi/seko/fi/page/00627) - percussions, [puhallinsoitin](https://finto.fi/seko/fi/page/00801) - winds, [sähkösoitin](https://finto.fi/seko/fi/page/01021) - electronic
 
 Some instruments have not been put into any of the above instrument groups and they are shown at this top level (error?):  [berjosta](https://finto.fi/seko/fi/page/00134), [continuo](https://finto.fi/seko/fi/page/00240),  [lelusoitin](https://finto.fi/seko/fi/page/00590), [munniharppu](https://finto.fi/seko/fi/page/00685), [neulaviulu](https://finto.fi/seko/fi/page/00699), [pūslé](https://finto.fi/seko/fi/page/00810), [saha (soitin)](https://finto.fi/seko/fi/page/00877), [sireeni (soitin)](https://finto.fi/seko/fi/page/00939), [suhistuspuu](https://finto.fi/seko/fi/page/00991)
 
