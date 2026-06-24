@@ -22,8 +22,8 @@ Some instruments have not been put into any of the above instrument groups and t
 - basic types: instruments,  voices,  ensembles
 - types: woodwinds, brass, string, percussion, keyboard, voice, electronic, etc.
 - classification - for groups of instruments,
-    - e.g. Hornbostel & Sachs provided by Mimo
-    - or cultural music types
+    - e.g. [Hornbostel & Sachs](https://vocabulary.mimo-international.com/HornbostelAndSachs/en/) - provided by Mimo
+    - or  music types (eg. wikidata : [Music by culture](https://en.wikipedia.org/wiki/Category:Music_by_culture)[Music by culture](https://en.wikipedia.org/wiki/Category:Music_by_culture) or [Music by genre](https://en.wikipedia.org/wiki/Category:Music_by_genre)[Music by genre](https://en.wikipedia.org/wiki/Category:Music_by_genre) or [Music by ethnicity](https://en.wikipedia.org/wiki/Category:Music_by_ethnicity)[Music by  ethnicity](https://en.wikipedia.org/wiki/Category:Music_by_ethnicity) )
 
 
 ## Mappings
@@ -39,38 +39,53 @@ For interoperability it would be beneficial to map the concepts appropriately to
 ## Additional relationships
 Several of these properties would need an external vocabulary to have more controlled entries.
 - Pitch and tuning of the instrument
-- wikipedia page of the instrument (Wikidata)
-- common names of the instrument
+    - e.g. [bf:musicKey](https://id.loc.gov/ontologies/bibframe.html#p_musicKey)
+- Wikipedia page of the instrument (Wikidata) 
+    - ``skos:related``
+- common names of the instrument 
+    - ``schema:name``
 - type of playing, e.g. solo or in an ensemble
+    - ``bf:ensemble`` (bf:Ensemble which inculde components), ``bf:ensembleType``(range: rdfs:Literal), ``bf:ensembleSize`` (range:bf:EnsembleSize)
 - links to other instruments often played with in an ensemble
+     - ``skos:related``
 - Geospatial information - original location of the instrument if possible (YSO-places)
+    - ``dct:spatial``; [schema:spatialCoverage](https://schema.org/spatialCoverage)
 - Images of the instrument (Wikidata or Wikimedia commons)
+    - [schema:image](https://schema.org/image) (range: schema:ImageObject|URL); ; [schema:photo](https://schema.org/photo)
 - Sound of the instrument (Wikimedia commons, major open access recordings)
+    - ``dct:relation`` - or a new specified property
 - Cultural connection - types of music where the instrument is used - (From Wikidata)
+    - [schema:genre](https://schema.org/genre)
 - Material from which the instrument is made (wood, plant, tissue, metal, plastic etc.)
+    - ``schema:material``
 - major features of the instrument if not available from the classification.
     - e.g. fretted vs. non-fretted string instruments.
+    - [schema:disambiguatingDescription](https://schema.org/disambiguatingDescription)
 - Manufacturer of the instrument
+    - ``schema:manufacturer``
 - Name of artists or profession playing the instrument (Wikidata) 
+    - ``schema:agent`` (range: schema:Person)
 - Users of the instrument - identified players or performers with the instrument (Wikipedia)
+   - ``schema:performer`` (domain: Event)
 
 ## Other sources for relationships
 As the ontology would be used primarily in library contect (for the moment)  there are no relationships to  musical works or notation as the relationship would be saved in the opposite direction.
 - links to descriptive documentation to help in metadata entry
-See also the Wikipedia template for musical instruments
-https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Musical_Instruments/Templates
+See also the Wikipedia template for musical instruments: https://en.wikipedia.org/wiki/Wikipedia:WikiProject_Musical_Instruments/Templates
 
-
+Add possibly more vocabularies:
+- MARC [Status codes](http://id.loc.gov/vocabulary/mstatus) - Codes and term sources to indicate the status of a resource
+- MARC [Relators](http://id.loc.gov/vocabulary/relators) - e.g. actor, artist, coductor, dancer, musician, singer, speaker, vocalist, voice actor 
 
 ***
 > Personal comments to the current Seko
-> - I would add the perfoming professions under a "solo" performer.
+> - Differing from LCMPT - I would add the perfoming professions under a "solo" performer.
 >     - johtaja (director), messupappi (priest), miimikko (mime), näyttelijä (actor), tanssija (dancer), viittoja (signer)
 > - moniviestin - this would not fall under any category as it may mix all of them...
 > - ääni (voice)  seems a bit strange as a broader concept for "instrument"...
 >
->If I could change this, I would have **four top concepts** for the current Seko: 
+> We might consider of having **three top concepts** for Seko: 
 >  1. esittäjä  (performer) -- under this I would put: ensemble & solo
 >  2. ääni (voice) - under this I would put human voice, animal voice, natural sound, unnatural sound
 >  3. soitin (instrument)
->  4. moniviestin (mixed media)
+
