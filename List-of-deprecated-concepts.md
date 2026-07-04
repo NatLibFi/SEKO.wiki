@@ -1,6 +1,6 @@
 During the editorial phase, several concepts have been set as deprecated. Most of them are redirected, usually to the concept with which it is merged, but sometimes to a broader concept. In some cases the concept ID is just inactivated.
 
-List:
+List (state at 2026-07-04):
 
 | Deprecated ID | label | replacedBy ID | label | Github issue number |
 | - | - | - | - | - |
@@ -14,18 +14,20 @@ List:
 | seko:00268 | dauli |seko:00269 | davul | [#37](https://github.com/NatLibFi/SEKO/issues/37) |
 | seko:00284 | doira | seko:00259 | davul | [#39](https://github.com/NatLibFi/SEKO/issues/39) |
 | seko:00289 | dotār | seko:00310 | dutār | 2026-06-24 |
-| seko:00291 | dousinguni | seko:87480 | donsonkoni (NEW CONCEPT) | [#11](https://github.com/NatLibFi/SEKO/issues/11) | 
+| seko:00291 | dousinguni | seko:87480 | donsonkoni **(NEW)** | [#11](https://github.com/NatLibFi/SEKO/issues/11) | 
 | seko:00292 | dranka | seko:00170 | bulgarija | [#40](https://github.com/NatLibFi/SEKO/issues/40) |
 | seko:00315 | džingas | seko:00372 | ģīga | [#46](https://github.com/NatLibFi/SEKO/issues/46) |
 | seko:00392 | NONE | - | - | NOT USED |
 | seko:00397 | harmoška | seko:00364 | garmon | [#4](https://github.com/NatLibFi/SEKO/issues/4) |
-| seko:00411 hojok | seko:01025 | t'aep'yongso | [#51](https://github.com/NatLibFi/SEKO/issues/51) |
-| seko:00502 kimbumba | seko:01096 | tingotalango | [#57](https://github.com/NatLibFi/SEKO/issues/57) |
+| seko:00411 | hojok | seko:01025 | t'aep'yongso | [#51](https://github.com/NatLibFi/SEKO/issues/51) |
+| seko:00502 | kimbumba | seko:01096 | tingotalango | [#57](https://github.com/NatLibFi/SEKO/issues/57) |
 | seko:00551 | krusta | seko:00627 | lyömäsoitin | [#76](https://github.com/NatLibFi/SEKO/issues/76) |
 | seko:00565 | kyják | seko:00499 | kiak | [#68](https://github.com/NatLibFi/SEKO/issues/68) |
 | seko:00574 | laghuto | seko:00586 | lauto | ? |
 | seko:00744 | pandora | seko:00090 | bandora | [#62](https://github.com/NatLibFi/SEKO/issues/62) |
 | seko:00911 | seljefløyte | seko:00782 | pitkähuilu | [#104](https://github.com/NatLibFi/SEKO/issues/104) |
 | seko:00926 | shruti petti | seko:00320 | tambura (sähkösoitin) | [#47](https://github.com/NatLibFi/SEKO/issues/47) |
-| seko:00933 | sikuri | seko:00932 | siku | https://github.com/NatLibFi/SEKO/issues/87 |
+| seko:00933 | sikuri | seko:00932 | siku | [#87](https://github.com/NatLibFi/SEKO/issues/87) |
+| seko:01137 | tumbandera | seko:01233 | maajousi **(NEW)** | [#57](https://github.com/NatLibFi/SEKO/issues/57) |
+| seko:01231 | laatikkorumpu | seko:00181 | cajón | [#73](https://github.com/NatLibFi/SEKO/issues/73) |
 | tbc | - | - | - | - | 
