@@ -17,6 +17,15 @@ In Seko the **instruments** are at the third level: _esittäjä_ > _ääni_ > **
 
 Some instruments have not been put into any of the above instrument groups and they are shown at this top level (error?):  [berjosta](https://finto.fi/seko/fi/page/00134), [continuo](https://finto.fi/seko/fi/page/00240),  [lelusoitin](https://finto.fi/seko/fi/page/00590), [munniharppu](https://finto.fi/seko/fi/page/00685), [neulaviulu](https://finto.fi/seko/fi/page/00699), [pūslé](https://finto.fi/seko/fi/page/00810), [saha (soitin)](https://finto.fi/seko/fi/page/00877), [sireeni (soitin)](https://finto.fi/seko/fi/page/00939), [suhistuspuu](https://finto.fi/seko/fi/page/00991)
 
+## Concept minimum content
+For any concept the **minimum** set of properties is:
+- rdfs:type
+- skos:prefLabel
+- dct:identifier
+- skos:broader (or skos:topConeptOf)
+- skos:exactMatch 
+To create interoperability, each conept should be mapped to at least one other international vocabulary which provides PIDs for its concepts by using
+a skos:mappingRelation property (one of skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:relatedMatch).
 
 ### Groupings for medium of performance - top concepts and hierarcy
 - basic types: instruments,  voices,  ensembles
