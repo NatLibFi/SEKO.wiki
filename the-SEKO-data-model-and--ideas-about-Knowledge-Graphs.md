@@ -24,8 +24,6 @@ For any concept the **minimum** set of properties is:
 - dct:identifier
 - skos:broader (or skos:topConeptOf)
 - skos:exactMatch 
-To create interoperability, each conept should be mapped to at least one other international vocabulary which provides PIDs for its concepts by using
-a skos:mappingRelation property (one of skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:relatedMatch).
 
 ### Groupings for medium of performance - top concepts and hierarcy
 - basic types: instruments,  voices,  ensembles
@@ -36,14 +34,21 @@ a skos:mappingRelation property (one of skos:closeMatch, skos:exactMatch, skos:b
 
 
 ## Mappings
-For interoperability it would be beneficial to map the concepts appropriately to international "standard" instrument vocabularies. Currently the plan is to include:
+To create interoperability, each conept should be mapped to at least one other international vocabulary which provides PIDs for its concepts by using
+a skos:mappingRelation property (one of skos:closeMatch, skos:exactMatch, skos:broadMatch, skos:narrowMatch and skos:relatedMatch).
+
+The mapped international "standard" instrument vocabularies would be according to the current plans:
 - Wikidata - musical instruments
     - SPARQL Wikidata - https://w.wiki/6Cn8
+- LCMPT Library of Congress Medium of Performance Thesaurus
+    - https://id.loc.gov/authorities/performanceMediums.html
 - MIMO Thesaurus of musical instrument names 
     - http://www.mimo-db.eu/InstrumentsKeywords#
     - https://vocabulary.mimo-international.com/InstrumentsKeywords/en/ 
-- LCMPT Library of Congress Medium of Performance Thesaurus
-    - https://id.loc.gov/authorities/performanceMediums.html
+- Possibly later
+   - Getty AAT
+   - Any other major instrument vocabularies, used by large museums and archives or services, such as Europeana. **Make a suggestion**
+
 
 ## Additional relationships
 Several of these properties would need an external vocabulary to have more controlled entries.
