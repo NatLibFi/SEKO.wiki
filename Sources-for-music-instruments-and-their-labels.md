@@ -9,8 +9,8 @@
 * MIMO - https://mimo-international.com/MIMO/
   * MIMO Thesaurus of musical instrument names https://vocabulary.mimo-international.com/InstrumentsKeywords/en/
 * hoorn.be - https://hoorn.be
-* Hello Music Theory https://hellomusictheory.com/learn/instruments/
-* Ethnomusicology https://content.lib.washington.edu/ethnomusicweb/
+* Hello Music Theory https://hellomusictheory.com/learn/instruments (read 2026-07-05)
+* U. Washington Ethnomusicology Archives https://content.lib.washington.edu/ethnomusicweb/
 * The Stringed Instrument Database https://stringedinstrumentdatabase.aornis.com/ (not updated, read 2026-07-05)
 * Institute of Musical Instrument Technology https://www.imit.org.uk/pages/a-to-z-of-musical-instrument.html
 * A to Z of percussion music https://www.percussion4u.co.uk/pages/a-to-z-of-percussion-instruments
