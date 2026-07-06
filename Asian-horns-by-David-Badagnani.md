@@ -1,9 +1,11 @@
-Saved from **David Badagnani**'s Facebook page https://www.facebook.com/media/set/?set=a.10159500206920562.1073741866.870535561&type=3
-> https://www.linkedin.com/in/david-badagnani-4a3121101/
-> https://melodyofchina.org/links/chinese-artists-database/other-musicians/
-> https://independent.academia.edu/DavidBadagnani
-> https://www.youtube.com/@dbadagna
-> https://earlychinesemusic.blogspot.com/ Eearly Chinese Music Resource (blog)
+> This page reproduces and organizes information originally shared by David Bagnani on Facebook. It is preserved here as research notes for the development of the SEKO vocabulary. The information should be independently verified before being used as authority data. Source
+ https://www.facebook.com/media/set/?set=a.10159500206920562.1073741866.870535561&type=3
+### About D. Badagnani
+> - https://www.linkedin.com/in/david-badagnani-4a3121101/
+> - https://melodyofchina.org/links/chinese-artists-database/other-musicians/
+> - https://independent.academia.edu/DavidBadagnani
+> - https://www.youtube.com/@dbadagna
+> - https://earlychinesemusic.blogspot.com/ Eearly Chinese Music Resource (blog)
 
 # Asian horns
 Images and accompanying documentation regarding horns used as traditional musical instruments in Asia. In Asia, traditional horns have been used for millennia and come in several forms. 
