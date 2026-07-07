@@ -1,6 +1,4 @@
-# Tools
-## SPARQL
-### finto.fi
+## finto.fi
 Search SEKO data from finto.fi - see examples at Kiwi https://www.kiwi.fi/spaces/Finto/pages/186484697/SPARQL-esimerkkej%C3%A4
 
 1. Go to  http://yasgui.triply.cc/.
@@ -9,7 +7,7 @@ Search SEKO data from finto.fi - see examples at Kiwi https://www.kiwi.fi/spaces
 4. Copy any exdample from the previous Kiwi web-page - or from below. 
 5. Click the play-button arrow (Run query), you should get the result of the query at thebottom of the page.
 
-### Examples 
+## Examples 
 #### 1 Get all skos:note values in SEKO
 ```
 # endpoint set at http://api.finto.fi/sparql
