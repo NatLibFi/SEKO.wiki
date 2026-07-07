@@ -23,3 +23,4 @@ GRAPH <http://urn.fi/urn:nbn:fi:au:seko:> {
 }
 }
 ```
+URL to the query https://api.triplydb.com/s/F77H630fY
