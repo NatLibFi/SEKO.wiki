@@ -3,7 +3,8 @@
 
 ## Luumu-ryhmä
 Specialist group on music metadata established in 1995 and incorporated into the Muusa group in 2017. 
-Homepage: [Kansallinen musiikin luettelointi- ja sisällönkuvailuryhmä Luumu](https://wiki.helsinki.fi/xwiki/bin/view/LUUMU/Kansallinen%20musiikin%20luettelointi-%20ja%20sis%C3%A4ll%C3%B6nkuvailuryhm%C3%A4%20Luumu/)  (A new version moved from Confluence to Xwiki)
+- Homepage: [Kansallinen musiikin luettelointi- ja sisällönkuvailuryhmä Luumu](https://wiki.helsinki.fi/xwiki/bin/view/LUUMU/) (new homepage address after transfer to Xwiki)
+- The follower MUUSA documents starting in 2018 are at https://www.kiwi.fi/spaces/muusa/overview
 
 Here is a compilation of the decisions by the Luumu and Muusa Groups related to the instrument vocabulary.
 > The original memos from 1995-2017 are viewable on the left panel of the above linked wiki-page of Luumu group.
