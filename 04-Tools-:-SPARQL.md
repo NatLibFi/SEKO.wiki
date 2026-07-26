@@ -24,3 +24,26 @@ GRAPH <http://urn.fi/urn:nbn:fi:au:seko:> {
 }
 ```
 URL to the query https://api.triplydb.com/s/F77H630fY
+
+## Wikidata
+### To find identifiers for Wikidata mapping
+
+```sparql
+# get all subclasses of "musical instrument" about 4300 and get identifiers from them
+        SELECT DISTINCT ?item ?itemLabel ?SEKO_ID ?LCMPT_ID ?MIMO_ID ?MB_ID ?GMO_ID ?MOP_ID 
+         WHERE {
+           SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
+           ?item wdt:P279+ wd:Q34379.
+           OPTIONAL { ?item wdt:P10063 ?SEKO_ID. }
+           OPTIONAL { ?item wdt:P8516 ?LCMPT_ID .}
+           OPTIONAL { ?item wdt:P1330 ?MB_ID . }
+           OPTIONAL { ?item wdt:P3763 ?MIMO_ID . }
+           OPTIONAL { ?item wdt:P8591 ?GMO_ID . }
+           OPTIONAL { ?item wdt:P11214 ?MOP_ID . }
+         }
+```  
+- link to the above query https://w.wiki/6DFs 
+- musical instrument http://www.wikidata.org/entity/Q34379
+
+### Hornbostel-Sachs markings
+ - sparql search on Wikidata https://w.wiki/6QPJ (2392 hits on 2026-07-05)
