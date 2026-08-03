@@ -1,7 +1,7 @@
 Työnimi
 ## Musiikin kulttuuriperinnön yhteentoimivat tietoaineistot (SEKO3)
 
-### Tiivistelmä (luonnos)
+**Tiivistelmä (luonnos)**
 
 SEKO3-hankkeen tavoitteena on luoda edellytykset pitkäjänteisesti ylläpidettävälle palvelulle, joka tukee soittimien ja esityskokoonpanojen yhdenmukaista kuvailua sekä parantaa musiikki- ja kulttuuriperintöaineistojen yhteentoimivuutta ja löydettävyyttä kirjastoissa, arkistoissa ja museoissa (KAM-sektori). Hanke perustuu Kansalliskirjaston Finto-palvelussa ylläpidettävään SEKO-sanastoon, jota laajennetaan ruotsin- ja englanninkielisillä vastineilla. Samalla täydennetään käsitteitä, määritelmiä, luokituksia ja kuvailutietoja sekä lisätään linkityksiä kansallisiin ja kansainvälisiin sanastoihin.
 
