@@ -1,7 +1,7 @@
 Työnimi
 ## Musiikin kulttuuriperinnön yhteentoimivat tietoaineistot (SEKO3)
 
-SEKO3 ei kehitä ainoastaan musiikki-instrumenttien sanastoa, vaan tukee suomalaisen musiikki- ja kulttuuriperinnön yhteistä käsitteistö- ja tunnisteinfrastruktuuria. Hanke kokoaa ensimmäistä kertaa yhteen suomalaisen soitintutkimuksen, kansanmusiikin tutkimuksen, museoiden, kirjastojen, arkistojen tuottamaa tietoa avoimeksi, yhteentoimivaksi tietoresurssiksi, joka palvelee sekä aineistojen kuvailua että tutkimusta.
+> _SEKO3 ei kehitä ainoastaan musiikki-instrumenttien sanastoa, vaan tukee suomalaisen musiikki- ja kulttuuriperinnön yhteistä käsitteistö- ja tunnisteinfrastruktuuria. Hanke kokoaa ensimmäistä kertaa yhteen suomalaisen soitintutkimuksen, kansanmusiikin tutkimuksen, museoiden, kirjastojen, arkistojen tuottamaa tietoa avoimeksi, yhteentoimivaksi tietoresurssiksi, joka palvelee sekä aineistojen kuvailua että tutkimusta._
 
 **Tiivistelmä (luonnos)**
 
