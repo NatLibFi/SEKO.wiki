@@ -1,4 +1,3 @@
-Työnimi
 ## Musiikin kulttuuriperinnön yhteentoimivat tietoaineistot
 
 > _Suomalainen esiintymiskokoonpanojen ontologia ei kehitä ainoastaan musiikki-instrumenttien sanastoa, vaan tukee suomalaisen musiikki- ja kulttuuriperinnön yhteistä käsitteistö- ja tunnisteinfrastruktuuria. Hanke kokoaa ensimmäistä kertaa yhteen suomalaisen soitintutkimuksen, kansanmusiikin tutkimuksen, museoiden, kirjastojen, arkistojen tuottamaa tietoa avoimeksi, yhteentoimivaksi tietoresurssiksi, joka palvelee sekä aineistojen kuvailua että tutkimusta._
