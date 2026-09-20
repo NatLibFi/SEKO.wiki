@@ -25,10 +25,9 @@ GRAPH <http://urn.fi/urn:nbn:fi:au:seko:> {
 ```
 URL to the query https://api.triplydb.com/s/F77H630fY
 
-## FINTO.FI
-Service: https://api.finto.fi/sparql
+## finto.fi
 
-- Find all musical instrument concepts in KOKO ontology that are not YSO-concepts
+#### Find all musical instrument concepts in KOKO ontology that are not YSO-concepts - 
 [https://api.triplydb.com/s/3tINcLofB](https://api.triplydb.com/s/3tINcLofB)
 
 ```
@@ -51,7 +50,7 @@ FILTER (lang(?label) = 'fi')
 
 ```
 
-### Check if the SEKO and YSO concepts have the same prefLabel (equalMatch)
+#### Check if the SEKO and YSO concepts have the same prefLabel (equalMatch)
 - [https://api.triplydb.com/s/HrPjoGiTW](https://api.triplydb.com/s/HrPjoGiTW)
 
 ```
@@ -79,7 +78,7 @@ WHERE {
 
 
 ## Wikidata
-### To find identifiers for Wikidata mapping
+#### To find identifiers for Wikidata mapping
 
 ```sparql
 # get all subclasses of "musical instrument" about 4300 and get identifiers from them
