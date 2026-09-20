@@ -45,13 +45,10 @@ SERVICE <http://api.finto.fi/sparql> {
 ?kokoconcept rdf:type ?type .
 FILTER (lang(?label) = 'fi')
     FILTER NOT EXISTS { ?kokoconcept a yso:Concept }
-#?kokoconcept skos:exactMatch ?yso .
+
 
 }
-#GRAPH <http://www.yso.fi/onto/yso/> {
-#?yso skos:prefLabel ?ysolabel .
-#FILTER (lang(?ysolabel) = 'fi')
-}
+
 ```
 
 ### Check if the SEKO and YSO concepts have the same prefLabel (equalMatch)
