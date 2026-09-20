@@ -68,7 +68,15 @@ WHERE {
 (  <http://urn.fi/urn:nbn:fi:au:seko:00027>  <http://www.yso.fi/onto/yso/p22040>  )
 (  <http://urn.fi/urn:nbn:fi:au:seko:00032>  <http://www.yso.fi/onto/yso/p29787>  )
 (  <http://urn.fi/urn:nbn:fi:au:seko:00033>  <http://www.yso.fi/onto/yso/p29967>  )
-   }
+  }
+  
+  # Search SEKO-concept label in Finnish
+  ?sekoConcept skos:prefLabel ?sekoLabel .
+  FILTER(lang(?sekoLabel) = "fi")
+  
+  # Search YSO-concept label in Finnish
+  ?ysoConcept skos:prefLabel ?ysoLabel .
+  FILTER(lang(?ysoLabel) = "fi")
 }
 ```
 
