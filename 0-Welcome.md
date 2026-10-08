@@ -17,6 +17,6 @@ In this wiki we plan to
 * **[Jarmo Saarikko](https://github.com/jarmosaarikko)** - expertise: ontology
    * researcher and information specialst. metadata, modelling, data search and management
    * Networking [https://www.linkedin.com/in/jarmosaarikko/](https://www.linkedin.com/in/jarmosaarikko/)- Research profile: [https://orcid.org/0000-0002-6801-6151](https://orcid.org/0000-0002-6801-6151)
-* **Heli Aalto** - expertise: musicology
+* **[Heli Aalto](https://github.com/heliaalto/)** - expertise: musicology
    * musicologist, writer, journalist, critic, information science
    * [Profile in the Finnish Critic Bank](https://www.arvostelijapankki.fi/profile/heliaalto) -  [Portfolio](https://heliaaportfolio.wordpress.com/) -  Research profile [https://orcid.org/0009-0000-2652-5823](https://orcid.org/0009-0000-2652-5823)
